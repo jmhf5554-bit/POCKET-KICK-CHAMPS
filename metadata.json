@@ -1,0 +1,6 @@
+{
+  "name": "Champs Tático",
+  "description": "Jogo de futebol arcade e gerenciamento de carreira inspirado em World Soccer Champs, com lances-chave em campo 2D e sistema interativo de peneiras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
